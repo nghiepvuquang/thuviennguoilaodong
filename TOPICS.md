@@ -5,9 +5,6 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp
-- [ ] Phụ cấp nào không phải đóng BHXH, không tính thuế TNCN
-- [ ] Cộng tác viên, làm tự do: khấu trừ thuế 10% và cách lấy lại
 - [ ] Quyết toán thuế TNCN năm 2026: ai phải tự quyết toán, hạn nộp
 - [ ] Đăng ký người phụ thuộc trên eTax Mobile: từng bước
 - [ ] Tra cứu quá trình đóng BHXH trên VssID: từng bước
@@ -43,5 +40,13 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-11-24 – Đủ tuổi nghỉ hưu chưa đủ 15 năm BHXH: trợ cấp hằng tháng tính thế nào? (/bai-viet/tro-cap-hang-thang-chua-du-15-nam-dong-bhxh/)
 - [x] 2026-11-28 – BHXH tự nguyện 2026: ai được tham gia, mức đóng thấp nhất và tiền hỗ trợ (/bai-viet/bhxh-tu-nguyen-2026/)
 - [x] 2026-11-29 – Hỗ trợ học nghề từ bảo hiểm thất nghiệp 2026: điều kiện, mức tiền, thủ tục (/bai-viet/ho-tro-hoc-nghe-tu-quy-bao-hiem-that-nghiep/)
+- [x] 2026-12-01 – Cộng tác viên bị khấu trừ thuế 10%: ngưỡng 5 triệu/lần và cách lấy lại tiền (/bai-viet/khau-tru-thue-10-phan-tram-cong-tac-vien/)
 
 ## Tạm hoãn
+- [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
+- [ ] Phụ cấp nào không phải đóng BHXH, không tính thuế TNCN – (01/12/2026) chưa đọc được nguyên văn Nghị định 253/2026/NĐ-CP (Điều 8) về các khoản không tính thuế; chưa xác nhận danh mục khoản không đóng BHXH sau Nghị định 158/2025 (Thông tư 10/2020 còn hiệu lực?).
+
+### Văn bản mới cần chủ web xem (ghi ngày 01/12/2026, chưa sửa số liệu)
+- Nghị định 253/2026/NĐ-CP (hiệu lực 01/7/2026): tiền ăn giữa ca theo nguồn thứ cấp nay miễn thuế đến 1,2 triệu đ/tháng (thay mốc 730.000 đ) – trang chủ vẫn ghi 730.000 đ; ngưỡng khấu trừ 10% thu nhập vãng lai tăng từ 2 lên 5 triệu đ/lần – bài "Hợp đồng thử việc" (FAQ) còn ghi 2 triệu.
+- Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN: nếu giảm 0,5% → 0,3% thì tỷ lệ DN đóng 21,5% và công cụ tính lương cần cập nhật.
+- Ngày 21/11/2026 Quốc hội thông qua luật sửa Bộ luật Lao động (thêm 2 ngày nghỉ lễ hưởng nguyên lương: 27/7 và 24/11), Luật ATVSLĐ sửa đổi, Luật BHXH sửa đổi – đều hiệu lực 01/3/2027.
