@@ -5,7 +5,6 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Quyết toán thuế TNCN năm 2026: ai phải tự quyết toán, hạn nộp
 - [ ] Đăng ký người phụ thuộc trên eTax Mobile: từng bước
 - [ ] Tra cứu quá trình đóng BHXH trên VssID: từng bước
 - [ ] Mã số thuế cá nhân là số CCCD: những điều cần biết
@@ -41,6 +40,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-11-28 – BHXH tự nguyện 2026: ai được tham gia, mức đóng thấp nhất và tiền hỗ trợ (/bai-viet/bhxh-tu-nguyen-2026/)
 - [x] 2026-11-29 – Hỗ trợ học nghề từ bảo hiểm thất nghiệp 2026: điều kiện, mức tiền, thủ tục (/bai-viet/ho-tro-hoc-nghe-tu-quy-bao-hiem-that-nghiep/)
 - [x] 2026-12-01 – Cộng tác viên bị khấu trừ thuế 10%: ngưỡng 5 triệu/lần và cách lấy lại tiền (/bai-viet/khau-tru-thue-10-phan-tram-cong-tac-vien/)
+- [x] 2026-12-03 – Quyết toán thuế TNCN năm 2026: ai phải tự quyết toán, hạn nộp khi nào? (/bai-viet/quyet-toan-thue-tncn-nam-2026/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
