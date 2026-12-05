@@ -5,11 +5,15 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Tra cứu quá trình đóng BHXH trên VssID: từng bước
 - [ ] Mã số thuế cá nhân là số CCCD: những điều cần biết
 - [ ] Lao động chưa thành niên: được làm gì, thời giờ làm việc (BLLĐ Chương XI)
 - [ ] Đóng BHXH khi làm nhiều công ty cùng lúc
 - [ ] Nghỉ không lương: quyền lợi BHXH, BHYT ảnh hưởng thế nào
+- [ ] Thẻ BHYT hết hạn khi nghỉ việc: cách gia hạn, chuyển sang BHYT hộ gia đình
+- [ ] Trợ cấp mai táng 2026: ai được nhận, mức bao nhiêu, hồ sơ
+- [ ] Người lao động cao tuổi đi làm: hợp đồng, BHXH và thuế TNCN
+- [ ] Công ty giữ bản chính bằng cấp, căn cước của người lao động: có đúng luật?
+- [ ] Chốt sổ BHXH khi nghỉ việc: thời hạn, cách tự kiểm tra
 
 ## Đã viết
 (20 bài đầu viết ngày 26/10/2026 – xem thư mục tools/articles.py và tools/articles2.py)
@@ -41,6 +45,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-01 – Cộng tác viên bị khấu trừ thuế 10%: ngưỡng 5 triệu/lần và cách lấy lại tiền (/bai-viet/khau-tru-thue-10-phan-tram-cong-tac-vien/)
 - [x] 2026-12-03 – Quyết toán thuế TNCN năm 2026: ai phải tự quyết toán, hạn nộp khi nào? (/bai-viet/quyet-toan-thue-tncn-nam-2026/)
 - [x] 2026-12-05 – Đăng ký người phụ thuộc trên eTax Mobile 2026: 6 bước và giấy tờ cần có (/bai-viet/dang-ky-nguoi-phu-thuoc-tren-etax-mobile/)
+- [x] 2026-12-06 – Tra cứu quá trình đóng BHXH trên VssID 2026: từng bước và cách đọc kết quả (/bai-viet/tra-cuu-qua-trinh-dong-bhxh-tren-vssid/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
