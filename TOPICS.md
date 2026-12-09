@@ -5,7 +5,6 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Lao động chưa thành niên: được làm gì, thời giờ làm việc (BLLĐ Chương XI)
 - [ ] Đóng BHXH khi làm nhiều công ty cùng lúc
 - [ ] Nghỉ không lương: quyền lợi BHXH, BHYT ảnh hưởng thế nào
 - [ ] Thẻ BHYT hết hạn khi nghỉ việc: cách gia hạn, chuyển sang BHYT hộ gia đình
@@ -46,6 +45,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-05 – Đăng ký người phụ thuộc trên eTax Mobile 2026: 6 bước và giấy tờ cần có (/bai-viet/dang-ky-nguoi-phu-thuoc-tren-etax-mobile/)
 - [x] 2026-12-06 – Tra cứu quá trình đóng BHXH trên VssID 2026: từng bước và cách đọc kết quả (/bai-viet/tra-cuu-qua-trinh-dong-bhxh-tren-vssid/)
 - [x] 2026-12-08 – Mã số thuế cá nhân là số CCCD: 6 điều người lao động cần biết năm 2026 (/bai-viet/ma-so-thue-ca-nhan-la-so-cccd/)
+- [x] 2026-12-10 – Lao động chưa thành niên: được làm việc gì, làm mấy giờ một ngày? (/bai-viet/lao-dong-chua-thanh-nien/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
