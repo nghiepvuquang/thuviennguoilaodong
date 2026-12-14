@@ -5,11 +5,15 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Thẻ BHYT hết hạn khi nghỉ việc: cách gia hạn, chuyển sang BHYT hộ gia đình
 - [ ] Trợ cấp mai táng 2026: ai được nhận, mức bao nhiêu, hồ sơ
 - [ ] Người lao động cao tuổi đi làm: hợp đồng, BHXH và thuế TNCN
 - [ ] Công ty giữ bản chính bằng cấp, căn cước của người lao động: có đúng luật?
 - [ ] Chốt sổ BHXH khi nghỉ việc: thời hạn, cách tự kiểm tra
+- [ ] Chi trả BHYT khi khám ở bệnh viện tư, khám theo yêu cầu: được thanh toán bao nhiêu?
+- [ ] Bị tai nạn giao thông trên đường đi làm: có được tính tai nạn lao động?
+- [ ] Hợp đồng lao động hết hạn mà vẫn làm việc: hợp đồng chuyển thành loại gì?
+- [ ] Đi công tác: công tác phí, phụ cấp lưu trú có tính thuế TNCN, đóng BHXH không?
+- [ ] Đối thoại tại nơi làm việc: người lao động được đề xuất gì, công ty phải tổ chức khi nào?
 
 ## Đã viết
 (20 bài đầu viết ngày 26/10/2026 – xem thư mục tools/articles.py và tools/articles2.py)
@@ -46,6 +50,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-10 – Lao động chưa thành niên: được làm việc gì, làm mấy giờ một ngày? (/bai-viet/lao-dong-chua-thanh-nien/)
 - [x] 2026-12-12 – Làm 2 công ty cùng lúc đóng BHXH thế nào? Quy tắc hợp đồng đầu tiên 2026 (/bai-viet/dong-bhxh-khi-lam-nhieu-cong-ty/)
 - [x] 2026-12-13 – Nghỉ không lương từ 14 ngày: BHXH, BHYT, thất nghiệp ảnh hưởng ra sao? (/bai-viet/nghi-khong-luong-anh-huong-bhxh-bhyt/)
+- [x] 2026-12-15 – Thẻ BHYT khi nghỉ việc: hết hạn lúc nào, cách mua BHYT hộ gia đình 2026 (/bai-viet/the-bhyt-khi-nghi-viec-bhyt-ho-gia-dinh/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
