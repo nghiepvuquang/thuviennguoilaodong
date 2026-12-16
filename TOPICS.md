@@ -5,7 +5,6 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Trợ cấp mai táng 2026: ai được nhận, mức bao nhiêu, hồ sơ
 - [ ] Người lao động cao tuổi đi làm: hợp đồng, BHXH và thuế TNCN
 - [ ] Công ty giữ bản chính bằng cấp, căn cước của người lao động: có đúng luật?
 - [ ] Chốt sổ BHXH khi nghỉ việc: thời hạn, cách tự kiểm tra
@@ -51,6 +50,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-12 – Làm 2 công ty cùng lúc đóng BHXH thế nào? Quy tắc hợp đồng đầu tiên 2026 (/bai-viet/dong-bhxh-khi-lam-nhieu-cong-ty/)
 - [x] 2026-12-13 – Nghỉ không lương từ 14 ngày: BHXH, BHYT, thất nghiệp ảnh hưởng ra sao? (/bai-viet/nghi-khong-luong-anh-huong-bhxh-bhyt/)
 - [x] 2026-12-15 – Thẻ BHYT khi nghỉ việc: hết hạn lúc nào, cách mua BHYT hộ gia đình 2026 (/bai-viet/the-bhyt-khi-nghi-viec-bhyt-ho-gia-dinh/)
+- [x] 2026-12-17 – Trợ cấp mai táng 2026: ai được nhận, mức 25,3 triệu đồng và hồ sơ (/bai-viet/tro-cap-mai-tang-2026/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
