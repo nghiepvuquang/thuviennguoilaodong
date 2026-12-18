@@ -53,7 +53,6 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-19 – Người lao động cao tuổi đi làm: hợp đồng, BHXH và thuế TNCN năm 2026 (/bai-viet/nguoi-lao-dong-cao-tuoi-di-lam/)
 
 ## Tạm hoãn
-
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
 - [ ] Phụ cấp nào không phải đóng BHXH, không tính thuế TNCN – (01/12/2026) chưa đọc được nguyên văn Nghị định 253/2026/NĐ-CP (Điều 8) về các khoản không tính thuế; chưa xác nhận danh mục khoản không đóng BHXH sau Nghị định 158/2025 (Thông tư 10/2020 còn hiệu lực?).
 
