@@ -5,11 +5,15 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Chi trả BHYT khi khám ở bệnh viện tư, khám theo yêu cầu: được thanh toán bao nhiêu?
 - [ ] Bị tai nạn giao thông trên đường đi làm: có được tính tai nạn lao động?
 - [ ] Hợp đồng lao động hết hạn mà vẫn làm việc: hợp đồng chuyển thành loại gì?
 - [ ] Đi công tác: công tác phí, phụ cấp lưu trú có tính thuế TNCN, đóng BHXH không?
 - [ ] Đối thoại tại nơi làm việc: người lao động được đề xuất gì, công ty phải tổ chức khi nào?
+- [ ] Sinh con thứ hai nghỉ thai sản 7 tháng từ 01/7/2026: điều kiện, cách tính tiền (Luật Dân số 113/2025/QH15)
+- [ ] Công ty điều chuyển người lao động làm công việc khác hợp đồng: tối đa bao nhiêu ngày, lương thế nào?
+- [ ] Bị quấy rối tình dục tại nơi làm việc: người lao động có quyền gì, khiếu nại ở đâu?
+- [ ] Hưởng trợ cấp thất nghiệp: thông báo tìm việc hằng tháng và các trường hợp bị dừng hưởng
+- [ ] Nghỉ hưu trước tuổi do suy giảm khả năng lao động: điều kiện và mức lương hưu 2026
 
 ## Đã viết
 (20 bài đầu viết ngày 26/10/2026 – xem thư mục tools/articles.py và tools/articles2.py)
@@ -51,6 +55,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-19 – Người lao động cao tuổi đi làm: hợp đồng, BHXH và thuế TNCN năm 2026 (/bai-viet/nguoi-lao-dong-cao-tuoi-di-lam/)
 - [x] 2026-12-20 – Công ty giữ bằng gốc, căn cước của nhân viên: trái luật, phạt đến 50 triệu (/bai-viet/cong-ty-giu-ban-chinh-bang-cap-can-cuoc/)
 - [x] 2026-12-22 – Chốt sổ BHXH khi nghỉ việc: thời hạn 14 ngày và cách tự kiểm tra 2026 (/bai-viet/chot-so-bhxh-khi-nghi-viec/)
+- [x] 2026-12-24 – Khám BHYT ở bệnh viện tư, khám theo yêu cầu: quỹ trả bao nhiêu 2026? (/bai-viet/bhyt-benh-vien-tu-kham-theo-yeu-cau/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
@@ -61,3 +66,6 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN: nếu giảm 0,5% → 0,3% thì tỷ lệ DN đóng 21,5% và công cụ tính lương cần cập nhật.
 - (05/12/2026) Thông tư 87/2026/TT-BTC (áp dụng từ 01/7/2026) nâng mức thu nhập tối đa của người phụ thuộc từ 1 triệu lên 3 triệu đ/tháng (bình quân tháng trong năm); bài "Giảm trừ gia cảnh 2026" mới chỉ ghi "mức do Bộ trưởng BTC quy định", có thể bổ sung con số này.
 - Ngày 21/11/2026 Quốc hội thông qua luật sửa Bộ luật Lao động (thêm 2 ngày nghỉ lễ hưởng nguyên lương: 27/7 và 24/11), Luật ATVSLĐ sửa đổi, Luật BHXH sửa đổi – đều hiệu lực 01/3/2027.
+
+### Văn bản mới cần chủ web xem (ghi ngày 24/12/2026, chưa sửa bài cũ)
+- Luật Dân số số 113/2025/QH15 (hiệu lực 01/7/2026) sửa Điều 139 Bộ luật Lao động: lao động nữ sinh con thứ hai được nghỉ thai sản 7 tháng, lao động nam được thêm ngày nghỉ khi vợ sinh. Bài "Chế độ thai sản 2026" (/bai-viet/che-do-thai-san-2026/) vẫn ghi chung 6 tháng – cần chủ web cho phép cập nhật.
