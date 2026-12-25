@@ -5,7 +5,6 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Bị tai nạn giao thông trên đường đi làm: có được tính tai nạn lao động?
 - [ ] Hợp đồng lao động hết hạn mà vẫn làm việc: hợp đồng chuyển thành loại gì?
 - [ ] Đi công tác: công tác phí, phụ cấp lưu trú có tính thuế TNCN, đóng BHXH không?
 - [ ] Đối thoại tại nơi làm việc: người lao động được đề xuất gì, công ty phải tổ chức khi nào?
@@ -56,6 +55,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-20 – Công ty giữ bằng gốc, căn cước của nhân viên: trái luật, phạt đến 50 triệu (/bai-viet/cong-ty-giu-ban-chinh-bang-cap-can-cuoc/)
 - [x] 2026-12-22 – Chốt sổ BHXH khi nghỉ việc: thời hạn 14 ngày và cách tự kiểm tra 2026 (/bai-viet/chot-so-bhxh-khi-nghi-viec/)
 - [x] 2026-12-24 – Khám BHYT ở bệnh viện tư, khám theo yêu cầu: quỹ trả bao nhiêu 2026? (/bai-viet/bhyt-benh-vien-tu-kham-theo-yeu-cau/)
+- [x] 2026-12-26 – Tai nạn giao thông trên đường đi làm có được tính tai nạn lao động? (/bai-viet/tai-nan-giao-thong-tren-duong-di-lam/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
