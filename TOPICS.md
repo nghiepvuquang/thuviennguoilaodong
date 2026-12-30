@@ -5,12 +5,14 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Đối thoại tại nơi làm việc: người lao động được đề xuất gì, công ty phải tổ chức khi nào?
 - [ ] Sinh con thứ hai nghỉ thai sản 7 tháng từ 01/7/2026: điều kiện, cách tính tiền (Luật Dân số 113/2025/QH15)
 - [ ] Công ty điều chuyển người lao động làm công việc khác hợp đồng: tối đa bao nhiêu ngày, lương thế nào?
 - [ ] Bị quấy rối tình dục tại nơi làm việc: người lao động có quyền gì, khiếu nại ở đâu?
 - [ ] Hưởng trợ cấp thất nghiệp: thông báo tìm việc hằng tháng và các trường hợp bị dừng hưởng
 - [ ] Nghỉ hưu trước tuổi do suy giảm khả năng lao động: điều kiện và mức lương hưu 2026
+- [ ] Thỏa ước lao động tập thể: người lao động được lợi gì, công ty có bắt buộc ký không?
+- [ ] Nội quy lao động: khi nào phải đăng ký, nội quy trái luật thì người lao động làm gì?
+- [ ] Tạm đình chỉ công việc: công ty được đình chỉ tối đa bao lâu, có được trả lương?
 
 ## Đã viết
 (20 bài đầu viết ngày 26/10/2026 – xem thư mục tools/articles.py và tools/articles2.py)
@@ -56,6 +58,7 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 - [x] 2026-12-26 – Tai nạn giao thông trên đường đi làm có được tính tai nạn lao động? (/bai-viet/tai-nan-giao-thong-tren-duong-di-lam/)
 - [x] 2026-12-27 – Hợp đồng lao động hết hạn vẫn đi làm: sau 30 ngày thành loại hợp đồng gì? (/bai-viet/hop-dong-lao-dong-het-han-van-lam-viec/)
 - [x] 2026-12-29 – Công tác phí, phụ cấp lưu trú có tính thuế TNCN, đóng BHXH không? (/bai-viet/cong-tac-phi-phu-cap-luu-tru-thue-tncn-bhxh/)
+- [x] 2026-12-31 – Đối thoại tại nơi làm việc: công ty phải tổ chức khi nào, bạn được nói gì? (/bai-viet/doi-thoai-tai-noi-lam-viec/)
 
 ## Tạm hoãn
 - [ ] Trợ cấp tai nạn lao động, bệnh nghề nghiệp – (01/12/2026) chưa có nguyên văn Điều 38, 49 Luật ATVSLĐ (bản hợp nhất sau Luật BHXH 2024); Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ-BNN mới ban hành (có thể giảm 0,5% → 0,3%) chưa đọc được; Luật sửa đổi Luật ATVSLĐ thông qua 21/11/2026, hiệu lực 01/3/2027. Viết lại khi có nguyên văn.
