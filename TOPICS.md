@@ -5,7 +5,6 @@ Chủ đề nào không đủ căn cứ pháp luật chắc chắn thì chuyển
 Người dùng có thể thêm chủ đề mới vào đầu danh sách bất cứ lúc nào.
 
 ## Chờ viết
-- [ ] Sinh con thứ hai nghỉ thai sản 7 tháng từ 01/7/2026: điều kiện, cách tính tiền (Luật Dân số 113/2025/QH15)
 - [ ] Công ty điều chuyển người lao động làm công việc khác hợp đồng: tối đa bao nhiêu ngày, lương thế nào?
 - [ ] Bị quấy rối tình dục tại nơi làm việc: người lao động có quyền gì, khiếu nại ở đâu?
 - [ ] Hưởng trợ cấp thất nghiệp: thông báo tìm việc hằng tháng và các trường hợp bị dừng hưởng
@@ -72,3 +71,4 @@ Người dùng có thể thêm chủ đề mới vào đầu danh sách bất c�
 
 ### Văn bản mới cần chủ web xem (ghi ngày 24/12/2026, chưa sửa bài cũ)
 - Luật Dân số số 113/2025/QH15 (hiệu lực 01/7/2026) sửa Điều 139 Bộ luật Lao động: lao động nữ sinh con thứ hai được nghỉ thai sản 7 tháng, lao động nam được thêm ngày nghỉ khi vợ sinh. Bài "Chế độ thai sản 2026" (/bai-viet/che-do-thai-san-2026/) vẫn ghi chung 6 tháng – cần chủ web cho phép cập nhật.
+- [x] 2027-01-02 – Sinh con thứ hai nghỉ thai sản 7 tháng: điều kiện và cách tính tiền 2026 (/bai-viet/sinh-con-thu-hai-nghi-thai-san-7-thang/)
